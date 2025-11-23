@@ -25,3 +25,7 @@ A rede foi dividida logicamente para isolar o tráfego entre diferentes departam
 * **Servidor DNS/WEB:** Hospedam serviços de resolução de nomes e aplicações web.
 * **Switches de Borda (2960-24TT):** Distribuem a conectividade dentro de cada setor (Secretaria, Professores, Labs).
 * **Conexões Trunk:** As ligações entre o switch central e os switches de borda são configuradas como **Trunk** para transportar o tráfego de todas as VLANs simultaneamente.
+
+## Screenshots
+
+![Topologia](./imgs/Topologia.png)
