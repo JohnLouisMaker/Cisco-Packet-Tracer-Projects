@@ -9,7 +9,7 @@ Esta rede é dividida em áreas funcionais (cores) interligadas por quatro rotea
 | **Externa**     | Azul        | Servidores Públicos (Google/Facebook) | `200.0.0.0 /27`      | `200.0.0.30`      |
 | **Core**        | Laranja     | Roteamento Central Redundante         | Redes /30            | Variável          |
 | **Acesso Fixo** | Rosa        | Servidor Local e PCs (DHCP)           | **`172.16.0.0 /26`** | **`172.16.0.62`** |
-| **Wireless**    | Amarelo     | Dispositivos Sem Fio                  | `192.168.0.0 /26`    | `192.168.0.1`    |
+| **Local**    | Amarelo     | Dispositivos com Ethernet              | `192.168.0.0 /26`    | `192.168.0.1`    |
 | **Internet**    | Verde-Claro | Conexão de Saída (Cloud/DSL)          | Variável             | N/A               |
 
 ---
@@ -28,10 +28,6 @@ Esta rede é dividida em áreas funcionais (cores) interligadas por quatro rotea
 * **Dispositivos:** Roteadores ISR4331 (R1, R2, R3, R4).
 * **Protocolo:** *[Estático]*. A função é conectar todas as sub-redes.
 
-### Acesso Wireless (Amarelo)
-
-* **Dispositivo:** Home Router.
-* **Serviço:** Atua como roteador/gateway para o segmento.
 
 ---
 
