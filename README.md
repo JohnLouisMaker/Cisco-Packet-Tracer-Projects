@@ -34,6 +34,30 @@ A conectividade foi verificada com testes **ICMP (ping)** entre os dispositivos 
 
 Consulte a pasta [projeto01](projeto01/) para os arquivos da simulação e materiais relacionados.
 
+## Projeto 02 — Rede Segmentada com VLANs
+
+A pasta [projeto02](projeto02/) contém uma topologia LAN que segmenta os dispositivos por departamento e serviço usando VLANs, com foco em organização, isolamento do tráfego e administração da rede.
+
+### Segmentação
+
+| VLAN/Segmento | Uso | Dispositivos/serviços |
+|---|---|---|
+| CPD / Servers | Serviços centrais | Servidores DHCP, DNS e WEB |
+| VLANs 10, 20 e 30 | Segmentos de serviços de rede | Inclui DHCP para gerenciamento de endereços IP |
+| Secretaria | Administrativo | PCs do setor |
+| Professores | Docentes | PCs da sala dos professores |
+| Alunos | Usuários finais | Laptops, smartphones e ponto de acesso Wi-Fi |
+| LAB01 | Laboratório de Informática 1 | PCs do laboratório |
+| LAB02 | Laboratório de Informática 2 | PCs do laboratório |
+
+### Componentes e conectividade
+
+- **Switch central Cisco 2960-24TT:** backbone que interliga os segmentos.
+- **Switches de borda Cisco 2960-24TT:** fornecem conectividade aos setores e laboratórios.
+- **Trunks:** ligações entre o switch central e os switches de borda transportam tráfego de múltiplas VLANs.
+- **Servidores DHCP:** fornecem endereços automaticamente para as VLANs 10 e 20.
+- **Servidores DNS/WEB:** oferecem resolução de nomes e serviços web.
+
 ## Como abrir
 
 1. Instale o [Cisco Packet Tracer](https://www.netacad.com/cisco-packet-tracer).
